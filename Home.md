@@ -5,7 +5,6 @@ Welcome to the trackit wiki!
 
 * Home page change to block view
 * Views to 'my' vs 'public' repos
-* Add member who created a team as a member and an admin on create
 * Views to 'my' vs 'all' teams
 * Create repo from the team view?
 * Setup perms on create repo
