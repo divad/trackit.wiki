@@ -5,7 +5,6 @@ Welcome to the trackit wiki!
 
 * Home page change to block view
 * Views to 'my' vs 'public' repos
-* Views to 'my' vs 'all' teams
 * Create repo from the team view?
 * Setup perms on create repo
 * Repo view
