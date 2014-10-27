@@ -2,12 +2,8 @@ Welcome to the trackit wiki!
 
 # TODO LIST:
 
-* ad groups can't have admin access - easy
+* repo restrict to IPs? (why? just. why?)
 
-* repo restrict to IPs?
-
-* Admin views (View all repos)
-
-* Pagination for block views
-
-* ssh keys
+* Admin views (View all repos) (easy)
+* Pagination for block views (hmm)
+* ssh keys (1.1)
